@@ -1,0 +1,6 @@
+
+1.0 written by Ralf Rosenberger Samstag, 26. März 2005
+
+2.0 written by Ralf Rosenberger Donnerstag, 04.Dezember 2025
+- Dialog-Fenster resizeable gemacht. (CResizeDlg-Klasse )
+- Allgemeine Verbesserungen im Code.
